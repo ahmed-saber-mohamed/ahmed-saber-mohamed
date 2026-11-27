@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Ahmed Saber 👋
+### 🎓 AI Student | 📊 Aspiring Data Analyst | 🐍 Python Developer
 
-<!--
-**ahmed-saber-mohamed/ahmed-saber-mohamed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm passionate about turning raw data into actionable insights and building intelligent solutions using Python and Machine Learning.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+* **Languages:** Python, SQL, C++
+* **Data Analysis & ML:** Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn
+* **Tools:** Git, GitHub, Visual Studio, Jupyter Notebook
+
+---
+
+### 📌 Featured Projects
+* **Customer Segmentation (K-Means Clustering):** Applied unsupervised machine learning to group customer data and uncover behavioral patterns.
+
+---
+
+### 📫 Connect with Me
+* **LinkedIn:** [Ahmed Saber](https://www.linkedin.com/in/ahmed-saber-3a06713b6)
